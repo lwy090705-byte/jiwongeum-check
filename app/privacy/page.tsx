@@ -64,7 +64,7 @@ export default function PrivacyPage() {
 
         <h2>6. 문의처</h2>
         <p>
-          개인정보 관련 문의: <strong>lwy2016@naver.com</strong>
+          개인정보 관련 문의: <strong>lwy090705@gmail.com</strong>
         </p>
 
         <h2>7. 방침의 변경</h2>

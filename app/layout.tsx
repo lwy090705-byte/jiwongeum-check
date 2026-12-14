@@ -80,7 +80,7 @@ const jsonLd = [
     inLanguage: "ko-KR",
     description:
       "2027 정부지원금·숨은 환급금을 조건 진단으로 찾아 주는 무료 정보 사이트. 공식 신청처 링크만 연결합니다.",
-    publisher: { "@type": "Organization", name: "지원금체크", email: "lwy2016@naver.com" },
+    publisher: { "@type": "Organization", name: "지원금체크", email: "lwy090705@gmail.com" },
   },
   {
     "@context": "https://schema.org",
@@ -93,7 +93,7 @@ const jsonLd = [
     description:
       "나이·가구 형태·일하는 형태·소득 구간을 선택하면 받을 수 있는 정부지원금과 숨은 환급금을 추려 주는 무료 체커.",
     offers: { "@type": "Offer", price: "0", priceCurrency: "KRW" },
-    publisher: { "@type": "Organization", name: "지원금체크", email: "lwy2016@naver.com" },
+    publisher: { "@type": "Organization", name: "지원금체크", email: "lwy090705@gmail.com" },
   },
 ];
 

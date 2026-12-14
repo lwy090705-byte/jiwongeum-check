@@ -57,7 +57,7 @@ export default function AboutPage() {
 
         <h2>문의</h2>
         <p>
-          정보가 틀렸거나 추가했으면 하는 제도가 있으면 <strong>lwy2016@naver.com</strong>으로 알려 주세요.
+          정보가 틀렸거나 추가했으면 하는 제도가 있으면 <strong>lwy090705@gmail.com</strong>으로 알려 주세요.
           가능하면 공식 출처 링크를 함께 보내 주시면 확인이 빠릅니다.
         </p>
       </div>

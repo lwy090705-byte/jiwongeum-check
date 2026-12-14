@@ -59,7 +59,7 @@ export default function FaqPage() {
         자주 묻는 질문
       </h1>
       <p style={{ color: "var(--color-muted)", fontSize: 14.5, margin: "0 0 26px" }}>
-        더 궁금한 점은 lwy2016@naver.com으로 보내 주세요.
+        더 궁금한 점은 lwy090705@gmail.com으로 보내 주세요.
       </p>
 
       <div className="card faq" style={{ padding: "8px 22px" }}>

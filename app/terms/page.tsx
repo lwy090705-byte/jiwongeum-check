@@ -68,7 +68,7 @@ export default function TermsPage() {
 
         <h2>제8조 (문의)</h2>
         <p>
-          서비스 관련 문의: <strong>lwy2016@naver.com</strong>
+          서비스 관련 문의: <strong>lwy090705@gmail.com</strong>
         </p>
       </div>
     </article>
